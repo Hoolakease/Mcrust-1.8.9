@@ -1,0 +1,10 @@
+/target/
+/.tools/
+/reference/
+*.zip
+/config.local.json
+/accounts.local.json
+/artifacts/
+__pycache__/
+/Mcrust.exe
+/libunwind.dll
